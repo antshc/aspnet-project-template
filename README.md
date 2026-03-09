@@ -1,1 +1,0 @@
-# aspnet-project-template
